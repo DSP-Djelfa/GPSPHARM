@@ -1,0 +1,8 @@
+
+{
+  "name": "PharmaCollector - Gestion des Pharmaciens",
+  "description": "Application de collecte de données pour les pharmaciens avec géolocalisation et base de données locale.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
